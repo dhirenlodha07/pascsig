@@ -1,0 +1,10 @@
+qwertyui
+
+git add . / git add abc.txt //add all files
+git commit -m "Updated frontend" //
+git remote add origin https://github.com/dhirenlodha07/pascsig.git
+git remote -v
+git branch dhiren 
+git checkout dhiren
+git status
+git push origin dhiren
